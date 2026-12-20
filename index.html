@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Kishore, a BCA student at SASTRA Deemed University interested in software development, AI, and technology." />
+  <title>Kishore | Developer Portfolio</title>
+
+  <!-- Google Fonts (with system fallbacks in CSS) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Futuristic ambient background & subtle grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--three" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Kishore Home">
+        <span class="brand__mark" aria-hidden="true">K</span>
+        <span class="brand__text">Kishore<span>.</span></span>
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button
+        class="nav__toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#education" class="nav__link">Education</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#certifications" class="nav__link">Certifications</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== 1. HOME / HERO ===================== -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-badge">
+            <span class="status-badge__dot" aria-hidden="true"></span>
+            BCA Student · SASTRA Deemed University
+          </div>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="gradient-text gradient-text--animated">Kishore.</span>
+          </h1>
+
+          <p class="hero__role" aria-live="polite">
+            <span class="hero__role-prefix">&gt;</span>
+            <span id="typed-role">BCA Student</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero__description">
+            An undergraduate student pursuing a Bachelor of Computer Applications at SASTRA Deemed University,
+            passionate about software development, AI, modern web technologies, and building clean, reliable solutions.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore My Work</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">Contact Me</a>
+          </div>
+
+          <!-- Social icons -->
+          <div class="hero__socials" aria-label="Social links">
+            <a
+              href="https://github.com/kishore2007-M"
+              class="social-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile (opens in a new tab)"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0012 2z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/kishore-m-161701377/"
+              class="social-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile (opens in a new tab)"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5a2 2 0 100 4 2 2 0 000-4ZM20.44 13.02c0-3.27-1.74-4.79-4.07-4.79a3.52 3.52 0 00-3.17 1.75h-.05V8.5H9.9v11h3.38v-5.44c0-1.43.27-2.82 2.05-2.82 1.75 0 1.77 1.64 1.77 2.91v5.35h3.34v-6.48Z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile image centerpiece + compact code summary card -->
+        <div class="hero__visual reveal">
+          <div class="profile-showcase">
+            <div class="profile-frame" aria-label="Profile image area for Kishore">
+              <div class="profile-frame__ring" aria-hidden="true"></div>
+              <div class="profile-frame__inner">
+                <img
+                  src="images/profile-photo.JPG"
+                  alt="Portrait of Kishore"
+                  class="profile-frame__img"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="profile-chip profile-chip--top" aria-hidden="true">
+                <span class="profile-chip__dot"></span>
+                C++ · Java · Web
+              </div>
+              <div class="profile-chip profile-chip--bottom" aria-hidden="true">
+                SASTRA · BCA
+              </div>
+            </div>
+
+            <div class="code-card" aria-label="Developer profile summary card">
+              <div class="code-card__header">
+                <div class="code-card__dots" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="code-card__filename">kishore.profile.js</span>
+              </div>
+              <pre class="code-card__body"><code><span class="tok-keyword">const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-str">"Kishore"</span>,
+  <span class="tok-prop">university</span>: <span class="tok-str">"SASTRA Deemed University"</span>,
+  <span class="tok-prop">focus</span>: [<span class="tok-str">"Software Dev"</span>, <span class="tok-str">"AI"</span>, <span class="tok-str">"Web"</span>]
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-indicator__mouse" aria-hidden="true">
+          <span class="scroll-indicator__wheel"></span>
+        </span>
+        <span>Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===================== 2. ABOUT ME ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">01 · About Me</span>
+          <h2 class="section__title">Getting to Know Me</h2>
+          <p class="section__subtitle">A brief introduction to who I am and what I study.</p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__card glass-card reveal">
+            <div class="about__profile">
+              <div class="about__avatar">
+                <img
+                  src="images/profile-photo.JPG"
+                  alt="Portrait of Kishore"
+                  class="about__avatar-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="about__profile-info">
+                <span class="badge">Developer Profile</span>
+                <h3 class="about__profile-name">Kishore</h3>
+                <span class="about__card-tag">BCA · SASTRA Deemed University</span>
+              </div>
+            </div>
+            <p class="about__lead">
+              I'm <strong>Kishore</strong>, a Bachelor of Computer Applications (BCA) student
+              at <strong>SASTRA Deemed University</strong> with a strong interest in
+              <strong>software development, AI, and emerging technology</strong>.
+            </p>
+            <p class="about__text">
+              Through coursework and hands-on projects, I continuously build my foundation across
+              core programming languages like C++, Java, and Python, responsive web development with
+              HTML, CSS, and JavaScript, and relational databases with MySQL.
+            </p>
+            <div class="about__interests" aria-label="Core interests">
+              <span class="interest-pill">Software Development</span>
+              <span class="interest-pill">Artificial Intelligence</span>
+              <span class="interest-pill">Modern Technology</span>
+            </div>
+            <!-- TODO: Feel free to personalize this paragraph with your own goals and interests -->
+          </div>
+
+          <div class="about__highlights reveal">
+            <article class="highlight-card glass-card">
+              <div class="highlight-card__icon highlight-card__icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-card__title">Software Development</h3>
+                <p class="highlight-card__text">Designing structured programs and solving problems with C++, Java, and Python.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card glass-card">
+              <div class="highlight-card__icon highlight-card__icon--violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3l1.8 4.8L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.7L12 3z" stroke-linejoin="round" />
+                  <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-card__title">AI &amp; Curiosity</h3>
+                <p class="highlight-card__text">Exploring artificial intelligence concepts and how smart tools shape modern software.</p>
+              </div>
+            </article>
+
+            <article class="highlight-card glass-card">
+              <div class="highlight-card__icon highlight-card__icon--cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M3 9h18M9 20V9" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="highlight-card__title">Web &amp; Technology</h3>
+                <p class="highlight-card__text">Building responsive web interfaces with HTML, CSS, JavaScript, and MySQL.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 3. EDUCATION ===================== -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">02 · Education</span>
+          <h2 class="section__title">Academic Background</h2>
+          <p class="section__subtitle">My current undergraduate degree program.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true">
+              <span class="timeline__pulse"></span>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__top">
+                <div>
+                  <span class="badge">Undergraduate Degree</span>
+                  <h3 class="timeline__degree">Bachelor of Computer Applications (BCA)</h3>
+                  <p class="timeline__school">SASTRA Deemed University</p>
+                </div>
+                <!-- TODO: Optionally add your actual duration badge here when ready -->
+              </div>
+
+              <p class="timeline__desc">
+                Pursuing core computer applications coursework covering programming, object-oriented design,
+                web technologies, and relational database management systems.
+              </p>
+
+              <div class="tag-list" aria-label="Related focus areas">
+                <span class="tag">C++</span>
+                <span class="tag">Java</span>
+                <span class="tag">Python</span>
+                <span class="tag">HTML / CSS / JS</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </article>
+          <!-- TODO: Duplicate the <article class="timeline__item"> block above to add school education (HSC / SSLC) if desired -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 4. SKILLS ===================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">03 · Skills</span>
+          <h2 class="section__title">Technical Toolkit</h2>
+          <p class="section__subtitle">Languages, web technologies, and database tools I work with.</p>
+        </div>
+
+        <!-- Interactive category filter buttons -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">All (7)</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="language">Programming Languages</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="web">Web Technologies</button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="database">Databases</button>
+        </div>
+
+        <div class="skills-groups reveal" id="skills-grid">
+          <!-- Group 1: Programming Languages -->
+          <div class="skill-group" data-group="language">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Programming Languages</h3>
+              <span class="skill-group__count">03</span>
+            </div>
+            <div class="skills__grid">
+              <article class="skill-card glass-card" data-category="language">
+                <div class="skill-card__icon skill-card__icon--cpp" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 2L20.5 7v10L12 22 3.5 17V7L12 2z" stroke-linejoin="round" />
+                    <path d="M11 9.5a3 3 0 100 5" stroke-linecap="round" />
+                    <path d="M14.5 12h3M16 10.5v3" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">C++</h4>
+                  <p class="skill-card__meta">OOP &amp; Systems Logic</p>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-category="language">
+                <div class="skill-card__icon skill-card__icon--java" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M5 11h11v4a5 5 0 01-10 0v-4z" stroke-linejoin="round" />
+                    <path d="M16 12h2a2 2 0 010 4h-2M4 20h14" stroke-linecap="round" />
+                    <path d="M9 8c0-1.5 1.5-1.5 1.5-3M13 8c0-1.5 1.5-1.5 1.5-3" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">Java</h4>
+                  <p class="skill-card__meta">Object-Oriented Language</p>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-category="language">
+                <div class="skill-card__icon skill-card__icon--python" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 3H9.5A2.5 2.5 0 007 5.5V9h5a2 2 0 012 2v1H7a3 3 0 00-3 3v1.5A2.5 2.5 0 006.5 19H9" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M12 21h2.5a2.5 2.5 0 002.5-2.5V15h-5a2 2 0 01-2-2v-1h7a3 3 0 003-3V7.5A2.5 2.5 0 0017.5 5H15" stroke-linecap="round" stroke-linejoin="round" />
+                    <circle cx="9.5" cy="6" r=".8" fill="currentColor" stroke="none" />
+                    <circle cx="14.5" cy="18" r=".8" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">Python</h4>
+                  <p class="skill-card__meta">Scripting &amp; Problem Solving</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Group 2: Web Technologies -->
+          <div class="skill-group" data-group="web">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Web Technologies</h3>
+              <span class="skill-group__count">03</span>
+            </div>
+            <div class="skills__grid">
+              <article class="skill-card glass-card" data-category="web">
+                <div class="skill-card__icon skill-card__icon--html" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 3h16l-1.5 16L12 21l-6.5-2L4 3z" stroke-linejoin="round" />
+                    <path d="M8 8h8l-.4 4H9l.3 3 2.7.9 2.7-.9.2-2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">HTML</h4>
+                  <p class="skill-card__meta">Semantic Web Structure</p>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-category="web">
+                <div class="skill-card__icon skill-card__icon--css" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M4 3h16l-1.5 16L12 21l-6.5-2L4 3z" stroke-linejoin="round" />
+                    <path d="M8 8h8l-.7 7.2L12 16.5l-3.3-1.3L8.5 13M8.5 11.5h7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">CSS</h4>
+                  <p class="skill-card__meta">Responsive Styling &amp; UI</p>
+                </div>
+              </article>
+
+              <article class="skill-card glass-card" data-category="web">
+                <div class="skill-card__icon skill-card__icon--js" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="3" width="18" height="18" rx="3" />
+                    <path d="M10.5 10v5a2 2 0 01-2 2H8" stroke-linecap="round" />
+                    <path d="M16.5 11.2c-.3-.7-1-1.2-1.8-1.2-1 0-1.7.6-1.7 1.4 0 .8.6 1.2 1.7 1.6 1.1.4 1.8.8 1.8 1.8 0 1-.8 1.7-2 1.7-1 0-1.8-.5-2.1-1.3" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">JavaScript</h4>
+                  <p class="skill-card__meta">Dynamic Web Interactivity</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Group 3: Databases -->
+          <div class="skill-group" data-group="database">
+            <div class="skill-group__header">
+              <h3 class="skill-group__title">Databases</h3>
+              <span class="skill-group__count">01</span>
+            </div>
+            <div class="skills__grid">
+              <article class="skill-card glass-card" data-category="database">
+                <div class="skill-card__icon skill-card__icon--mysql" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <ellipse cx="12" cy="5.5" rx="7.5" ry="2.8" />
+                    <path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13" />
+                    <path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8" />
+                  </svg>
+                </div>
+                <div>
+                  <h4 class="skill-card__name">MySQL</h4>
+                  <p class="skill-card__meta">Relational Database Queries</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. PROJECTS ===================== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">04 · Projects</span>
+          <h2 class="section__title">Featured Projects</h2>
+          <p class="section__subtitle">Selected academic and mini projects demonstrating core concepts.</p>
+        </div>
+
+        <div class="projects__grid">
+          <!-- Project 1 -->
+          <article class="project-card project-card--blue glass-card reveal">
+            <div class="project-card__accent project-card__accent--blue" aria-hidden="true"></div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="project-card__icon project-card__icon--blue" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="4" y="3" width="16" height="14" rx="3" />
+                    <path d="M4 11h16M8 17l-2 4M16 17l2 4M9 14h.01M15 14h.01" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="project-card__index">01</span>
+              </div>
+
+              <h3 class="project-card__title">C++ Train Reservation System</h3>
+              <p class="project-card__desc">
+                A C++ project focused on handling train ticket reservation workflows such as managing
+                train details, booking records, and passenger information.
+              </p>
+
+              <div class="tag-list">
+                <span class="tag">C++</span>
+                <span class="tag">OOP</span>
+  
+              </div>
+
+              <div class="project-card__actions">
+                <button
+                  class="btn btn--small btn--primary"
+                  type="button"
+                  data-project="train"
+                >
+                  View Details
+                </button>
+                <!-- Source Code button is omitted until a real repository URL is available -->
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card project-card--violet glass-card reveal">
+            <div class="project-card__accent project-card__accent--violet" aria-hidden="true"></div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="project-card__icon project-card__icon--violet" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="project-card__index">02</span>
+              </div>
+
+              <h3 class="project-card__title">C++ Banking Management System</h3>
+              <p class="project-card__desc">
+                A C++ management project built to model core banking operations including account
+                records, balance inquiries, and basic transaction flows.
+              </p>
+
+              <div class="tag-list">
+                <span class="tag">C++</span>
+                <span class="tag">OOP</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button
+                  class="btn btn--small btn--primary"
+                  type="button"
+                  data-project="banking"
+                >
+                  View Details
+                </button>
+                <!-- Source Code button is omitted until a real repository URL is available -->
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card project-card--cyan glass-card reveal">
+            <div class="project-card__accent project-card__accent--cyan" aria-hidden="true"></div>
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <span class="project-card__icon project-card__icon--cyan" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18" />
+                  </svg>
+                </span>
+                <span class="project-card__index">03</span>
+              </div>
+
+              <h3 class="project-card__title">TravelGo – Travel Booking Mini Project</h3>
+              <p class="project-card__desc">
+                A travel booking application developed to help users explore destinations and
+                manage travel bookings.
+              </p>
+
+              <div class="tag-list">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MySQL</span>
+              </div>
+
+              <div class="project-card__actions">
+                <button
+                  class="btn btn--small btn--primary"
+                  type="button"
+                  data-project="travelgo"
+                >
+                  View Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CERTIFICATIONS ===================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">05 · Certifications</span>
+          <h2 class="section__title">Certifications</h2>
+          <p class="section__subtitle">
+            Verified learning credentials and programming certifications.
+          </p>
+        </div>
+
+        <div class="certs__grid reveal">
+          <!-- Featured Certification: C++ Programming – ScholarHat -->
+          <article class="cert-card cert-card--featured glass-card">
+            <!-- Certificate PDF preview (populated automatically when assets/certificates/scholarhat-cpp.pdf exists) -->
+            <div
+              class="cert-preview"
+              id="cert-preview-scholarhat"
+              aria-label="Certificate preview area for C++ Programming from ScholarHat"
+            >
+              <div class="cert-preview__placeholder" id="cert-preview-scholarhat-fallback">
+                <div class="cert-preview__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="3" y="4" width="18" height="14" rx="2" />
+                    <path d="M7 9h10M7 13h6" stroke-linecap="round" />
+                    <circle cx="16.5" cy="15.5" r="3" />
+                    <path d="M15.5 18.3l-.5 2.7 1.5-.9 1.5.9-.5-2.7" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="cert-preview__label">Certificate PDF Not Found</span>
+                <span class="cert-preview__sub">
+                  Place your file at <code>assets/certificates/scholarhat-cpp.pdf</code> to preview it here.
+                </span>
+              </div>
+            </div>
+
+            <div class="cert-card__content">
+              <div class="cert-card__meta-row">
+                <span class="badge">ScholarHat</span>
+              </div>
+              <h3 class="cert-card__title">C++ Programming – ScholarHat</h3>
+              <p class="cert-card__meta">
+                Certification in C++ programming issued by ScholarHat.
+              </p>
+
+              <div class="cert-card__actions">
+                <button
+                  type="button"
+                  class="btn btn--small btn--primary"
+                  id="btn-view-cert-scholarhat"
+                  data-cert-preview="cpp-scholarhat"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M15 3h6v6M10 14L21 3M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Reserved slot for future verified certifications -->
+          <article class="cert-card cert-card--placeholder glass-card">
+            <div class="cert-card__placeholder-body">
+              <div class="cert-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="cert-card__title">More Certifications</h3>
+              <p class="cert-card__meta">Additional verified courses, workshops, and credentials will appear here.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 7. CONTACT ===================== -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">06 · Contact</span>
+          <h2 class="section__title">Get in Touch</h2>
+          <p class="section__subtitle">
+            Connect with me on GitHub or LinkedIn.
+          </p>
+        </div>
+
+        <div class="contact-cta glass-card reveal">
+          <div class="contact-cta__text">
+            <h3 class="contact-cta__title">Let's connect and build something meaningful.</h3>
+            <p class="contact-cta__desc">
+              Feel free to reach out for collaborations, learning opportunities, or tech discussions.
+            </p>
+          </div>
+          <a
+            href="https://www.linkedin.com/in/kishore-m-161701377/"
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Connect on LinkedIn</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="contact__grid reveal">
+          <!-- Email card hidden until a real email address is provided -->
+          <a
+            href=""
+            id="contact-email-card"
+            class="contact-card glass-card"
+            hidden
+          >
+            <div class="contact-card__icon contact-card__icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value" id="contact-email-value"></span>
+            </div>
+            <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <a
+            href="https://github.com/kishore2007-M"
+            class="contact-card glass-card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile: kishore2007-M (opens in a new tab)"
+          >
+            <div class="contact-card__icon contact-card__icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2a10 10 0 00-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0112 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10 10 0 0012 2z" />
+              </svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">github.com/kishore2007-M</span>
+            </div>
+            <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/kishore-m-161701377/"
+            class="contact-card glass-card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile: kishore-m-161701377 (opens in a new tab)"
+          >
+            <div class="contact-card__icon contact-card__icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5a2 2 0 100 4 2 2 0 000-4ZM20.44 13.02c0-3.27-1.74-4.79-4.07-4.79a3.52 3.52 0 00-3.17 1.75h-.05V8.5H9.9v11h3.38v-5.44c0-1.43.27-2.82 2.05-2.82 1.75 0 1.77 1.64 1.77 2.91v5.35h3.34v-6.48Z" />
+              </svg>
+            </div>
+            <div class="contact-card__info">
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">linkedin.com/in/kishore-m-161701377</span>
+            </div>
+            <svg class="contact-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">
+        &copy; <span id="current-year"></span> Kishore. Built with HTML, CSS &amp; JavaScript.
+      </p>
+      <a href="#home" class="site-footer__link">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- ===================== BACK TO TOP BUTTON ===================== -->
+  <button
+    class="back-to-top"
+    id="back-to-top"
+    type="button"
+    aria-label="Scroll back to top"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <!-- ===================== PROJECT DETAILS MODAL ===================== -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal="true"></div>
+    <div class="modal__dialog glass-card" role="document">
+      <button class="modal__close" id="modal-close" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+      <span class="badge" id="modal-eyebrow">Project Details</span>
+      <h3 class="modal__title" id="modal-title"></h3>
+      <p class="modal__desc" id="modal-desc"></p>
+      <div class="modal__section">
+        <h4 class="modal__heading">Key Focus</h4>
+        <ul class="modal__list" id="modal-highlights"></ul>
+      </div>
+      <div class="tag-list" id="modal-tags"></div>
+      <div class="modal__actions">
+        <a href="#" class="btn btn--small btn--primary" id="modal-source-link" hidden>
+          <span>Source Code</span>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <button type="button" class="btn btn--small btn--secondary" data-close-modal="true">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CERTIFICATE PREVIEW MODAL ===================== -->
+  <div class="modal" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="modal__backdrop" data-close-cert-modal="true"></div>
+    <div class="modal__dialog modal__dialog--wide glass-card" role="document">
+      <button class="modal__close" id="cert-modal-close" type="button" aria-label="Close certificate preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+      <span class="badge" id="cert-modal-issuer">ScholarHat</span>
+      <h3 class="modal__title" id="cert-modal-title">C++ Programming – ScholarHat</h3>
+      <div class="cert-modal__frame" id="cert-modal-frame">
+        <div class="cert-preview__placeholder">
+          <div class="cert-preview__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <rect x="3" y="4" width="18" height="14" rx="2" />
+              <path d="M7 9h10M7 13h6" stroke-linecap="round" />
+              <circle cx="16.5" cy="15.5" r="3" />
+              <path d="M15.5 18.3l-.5 2.7 1.5-.9 1.5.9-.5-2.7" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <span class="cert-preview__label">Certificate PDF Not Found</span>
+          <span class="cert-preview__sub">
+            Save your certificate file at <code>assets/certificates/scholarhat-cpp.pdf</code> to preview it here.
+          </span>
+        </div>
+      </div>
+      <div class="modal__actions">
+        <a
+          href="assets/certificates/scholarhat-cpp.pdf"
+          class="btn btn--small btn--primary"
+          id="cert-modal-open-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          <span>Open PDF in New Tab</span>
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <button type="button" class="btn btn--small btn--secondary" data-close-cert-modal="true">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
